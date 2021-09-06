@@ -20,21 +20,21 @@ Internet Relay Chat was created in 1988 and has hardly changed. It can be used t
 
 IRC does not have message history. You can only receive replies while your computer is turned on and connected to the channel you want to follow. Some people run their IRC programs on remote servers for that reason.
 
-IRC is organised into networks. Each network consists of many servers. It (mostly) does not matter which server you connect to as long as it belongs to the network you want to use. Neırssi supports connections to many networks at the same time.
+IRC is organised into networks. Each network consists of many servers. It (mostly) does not matter which server you connect to as long as it belongs to the network you want to use. Irssi supports connections to many networks at the same time.
 
-Each network contains many channels, rooms that are often dedicated to discussing a specific topic. You can find many channels on https://netsplit.de/ or using a search engine with the keyword "IRC". Neırssi supports joining many channels at the same time.
+Each network contains many channels, rooms that are often dedicated to discussing a specific topic. You can find many channels on https://netsplit.de/ or using a search engine with the keyword "IRC". Irssi supports joining many channels at the same time.
 
 There is a rather large IRC network catering to free and open-source software and peer directed projects at https://libera.chat/ and a smaller one at https://www.oftc.net/ -- many free software projects still have support channels on these IRC networks (although some have moved to Matrix or proprietary platforms like Discord).
 
 ## First start
 
-After (compiling and) installing Neırssi, to start it, open a shell (Terminal) and type:
+After (compiling and) installing Irssi, to start it, open a shell (Terminal) and type:
 
 ```
 irssi
 ```
 
-You should be greeted by a blinking cursor behind `[(status)]`. You are now in the status window of Neırssi. Window is the Irssi name for what you might nowadays call a "Web browser tab".
+You should be greeted by a blinking cursor behind `[(status)]`. You are now in the status window of Irssi. Window is the Irssi name for what you might nowadays call a "Web browser tab".
 
 If you want, you can pick a nick name (handle) that will be shown to others reading your messages now, by typing
 
@@ -42,15 +42,15 @@ If you want, you can pick a nick name (handle) that will be shown to others read
 /set nick whatyouwant
 ```
 
-Each command or message can be sent by pressing Enter. Commands in Neırssi start with a `/`. If there is no `/`, then the line that you wrote will be sent as a message to the channel that you have open, for everyone to see.
+Each command or message can be sent by pressing Enter. Commands in Irssi start with a `/`. If there is no `/`, then the line that you wrote will be sent as a message to the channel that you have open, for everyone to see.
 
 ### Leaving
 
-Type `/quit` to get out of Neırssi.
+Type `/quit` to get out of Irssi.
 
 ## Connecting to a network
 
-Neırssi comes with some predefined networks. You can see the current list of networks by typing
+Irssi comes with some predefined networks. You can see the current list of networks by typing
 
 ```
 /network
@@ -72,7 +72,7 @@ Many IRC networks (but not all) offer a way to register a user account. Sometime
 
 User accounts are always specific to a network.
 
-For the Libera Chat network, you can find instructions how to register and set up your account with Neırssi on https://github.com/shabble/irssi-docs/wiki/liberachat#configure-sasl-automated-log-in
+For the Libera Chat network, you can find instructions how to register and set up your account with Irssi on https://github.com/shabble/irssi-docs/wiki/liberachat#configure-sasl-automated-log-in
 
 ## Joining a channel
 
@@ -106,7 +106,7 @@ If you want to hide them by default, `/set window_default_hidelevel hidden joins
 
 ## Adding a new network
 
-If you want to join a network that is not there, you first need to find at least one server of that network. Let's say you have found the room [#hackint](https://netsplit.de/channels/details.php?room=%23hackint&net=hackint) on netsplit.de and want to join it. Then you can find that the [server](https://netsplit.de/servers/?net=hackint) is irc.hackint.org, port 6697, SSL (TLS) on. To add it to Neırssi, use the commands:
+If you want to join a network that is not there, you first need to find at least one server of that network. Let's say you have found the room [#hackint](https://netsplit.de/channels/details.php?room=%23hackint&net=hackint) on netsplit.de and want to join it. Then you can find that the [server](https://netsplit.de/servers/?net=hackint) is irc.hackint.org, port 6697, SSL (TLS) on. To add it to Irssi, use the commands:
 
 ```
 /network add hackint
@@ -141,7 +141,7 @@ The settings that can be changed with /SET are described on https://irssi.org/do
 
 ## About Scripts
 
-You can pimp your Neırssi by installing scripts. Many Perl scripts written by other Irssi users can be found on https://scripts.irssi.org/
+You can pimp your Irssi by installing scripts. Many Perl scripts written by other Irssi users can be found on https://scripts.irssi.org/
 
 Most of them should be compatible with Neırssi (but some may not, also see the Full Change log for some incompatible ones)
 
